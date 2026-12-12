@@ -1,0 +1,23 @@
+title: "Windstream Email Help"
+description: "Practical guides for email login, webmail access, and troubleshooting."
+url: "https://YOUR-GITHUB-USERNAME.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name/
+defaults:
+  - scope:
+      path: ""
+      type: "articles"
+    values:
+      layout: article
+plugins: []
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - "*.zip"

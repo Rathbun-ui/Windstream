@@ -1,0 +1,11 @@
+{
+  "articles": 300,
+  "categories": {
+    "Email Login": 100,
+    "Webmail Login": 100,
+    "Troubleshooting": 100
+  },
+  "minimum_article_words": 2188,
+  "maximum_article_words": 2311,
+  "prohibited_terms_in_articles": 0
+}
