@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>{% include head.html %}</head>
+<body data-search-index="{{ '/search-index.json' | relative_url }}">
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="{{ '/' | relative_url }}">Windstream Email Help</a>
+<nav aria-label="Main navigation">
+<a href="{{ '/categories/email-login/' | relative_url }}">Email Login</a>
+<a href="{{ '/categories/webmail-login/' | relative_url }}">Webmail Login</a>
+<a href="{{ '/categories/troubleshooting/' | relative_url }}">Troubleshooting</a>
+</nav></div></header>
+<main class="wrap">{{ content }}</main>
+<footer class="site-footer"><div class="wrap">
+<p>Informational guides for understanding email access and common webmail issues.</p>
+<p><a href="{{ '/independent-information-provider/' | relative_url }}">Information about this website</a> · <a href="{{ '/disclaimer/' | relative_url }}">Disclaimer</a></p>
+</div></footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body></html>
