@@ -1504,5 +1504,10 @@
     <loc>https://windstreamknowledge.github.io/articles/www-windstream-net-email-login-what-to-know-about-finding-webmail-servic/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+      <url>
+    <loc>https://windstreamknowledge.github.io/categories/troubleshooting/</loc>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
   </url>
 </urlset>
