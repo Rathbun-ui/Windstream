@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://windstreamknowledge.github.io
+Sitemap: https://windstreamknowledge.github.io/sitemap.xml
