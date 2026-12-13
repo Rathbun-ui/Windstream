@@ -2,8 +2,8 @@
 title: "Windstream Email Help"
 description: "Practical guides for email login, webmail access, and troubleshooting."
 
-url: "https://rathbun-ui.github.io"
-baseurl: "/Windstream"
+url: "https://windstreamknowledge.github.io"
+baseurl: ""
 
 markdown: kramdown
 permalink: pretty
